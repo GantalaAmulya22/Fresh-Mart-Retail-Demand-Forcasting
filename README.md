@@ -60,15 +60,17 @@ Random Forest improved MAE by approximately 34.1% compared with the seasonal nai
 * Identified store-product combinations that may need additional inventory.
 
 **Power BI Dashboard**
-### 1. Sales Performance Overview
-![Sales Dashboard](Sales.png)
 
-### 2. Demand Forecast
-![Demand Forecast](Forecast.png)
+## 📊 Dashboard Preview
 
-### 3. Inventory Planning
-![Inventory Dashboard](Inventory.png)
-**Key Business Outcomes**
+### Sales Dashboard
+![Sales Dashboard](Sales.png.png)
+
+### Sales Forecast - Next 7 Days
+![Forecast](Forecast.png.png)
+
+### Inventory Alerts
+![Inventory](Inventory.png.png)
 
 * Identified sales patterns across products, categories, and stores.
 * Evaluated demand forecasting models using MAE, RMSE, and R².
