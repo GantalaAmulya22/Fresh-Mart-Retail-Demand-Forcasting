@@ -64,13 +64,13 @@ Random Forest improved MAE by approximately 34.1% compared with the seasonal nai
 ## 📊 Dashboard Preview
 
 ### Sales Dashboard
-![Sales Dashboard](Sales.png.png)
+![Sales Dashboard](screenshots/Sales.png.png)
 
 ### Sales Forecast - Next 7 Days
-![Forecast](Forecast.png.png)
+![Forecast](screenshots/Forecast.png.png)
 
 ### Inventory Alerts
-![Inventory](Inventory.png.png)
+![Inventory](screenshots/Inventory.png.png)
 
 * Identified sales patterns across products, categories, and stores.
 * Evaluated demand forecasting models using MAE, RMSE, and R².
