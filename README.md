@@ -61,13 +61,13 @@ Random Forest improved MAE by approximately 34.1% compared with the seasonal nai
 
 **Power BI Dashboard**
 ### 1. Sales Performance Overview
-![Sales Dashboard](Dashboard_Screenshots/Sales.png)
+![Sales Dashboard](Sales.png)
 
 ### 2. Demand Forecast
-![Demand Forecast](Dashboard_Screenshots/Forecast.png)
+![Demand Forecast](Forecast.png)
 
 ### 3. Inventory Planning
-![Inventory Dashboard](Dashboard_Screenshots/Inventory.png)
+![Inventory Dashboard](Inventory.png)
 **Key Business Outcomes**
 
 * Identified sales patterns across products, categories, and stores.
